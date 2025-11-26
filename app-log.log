@@ -1,0 +1,232 @@
+2025-05-23 09:59:55 INFO  System: Boot sequence initiated.
+2025-05-23 09:59:56 INFO  System: Kernel version 5.15.0-76-generic loaded.
+2025-05-23 09:59:58 INFO  Network: Network interface eth0 up. IP: 192.168.1.50
+2025-05-23 10:00:00 INFO  App: Starting Service v2.4.1...
+2025-05-23 10:00:01 DEBUG App: Loading configuration from /etc/app/config.yaml
+2025-05-23 10:00:01 ERROR Database: Connection failed to database at db.internal:5432
+2025-05-23 10:00:02 WARN  App: Retrying database connection (Attempt 1/5)...
+2025-05-23 10:00:03 INFO  Database: Connection established successfully.
+2025-05-23 10:00:05 INFO  App: Service started on port 8080.
+2025-05-23 10:00:10 INFO  Auth: User 'admin' logged in from 10.0.0.5
+2025-05-23 10:00:12 DEBUG API: Received GET request for /api/v1/status
+2025-05-23 10:00:15 INFO  Cron: Scheduled task 'CleanupTempFiles' started.
+2025-05-23 10:00:16 INFO  Cron: Scheduled task 'CleanupTempFiles' completed. Deleted 14 files.
+2025-05-23 10:00:20 WARN  Memory: Usage at 75% on worker-node-01.
+2025-05-23 10:00:25 INFO  Auth: User 'jdoe' logged in from 192.168.0.12
+2025-05-23 10:00:30 DEBUG API: Received POST request for /api/v1/upload
+2025-05-23 10:00:32 INFO  API: File upload completed. Size: 5MB.
+2025-05-23 10:00:45 ERROR API: Timeout while reading from API endpoint /external/validate
+2025-05-23 10:00:46 WARN  App: Circuit breaker 'ExternalAPI' is open.
+2025-05-23 10:00:50 INFO  App: Health check passed.
+2025-05-23 10:01:00 INFO  Metrics: CPU: 45%, Mem: 60%, Disk: 22%
+2025-05-23 10:01:05 INFO  Auth: User 'jdoe' logged out.
+2025-05-23 10:01:10 ERROR Database: Query timeout on table 'orders'. Duration: 5002ms
+2025-05-23 10:01:12 WARN  Database: Slow query detected: SELECT * FROM huge_table
+2025-05-23 10:01:15 INFO  App: Cache cleared for key 'user_session_123'.
+2025-05-23 10:01:20 DEBUG API: Received GET request for /api/v1/products
+2025-05-23 10:01:22 INFO  API: Returned 50 records to client.
+2025-05-23 10:01:30 ERROR Database: Connection failed to database
+2025-05-23 10:01:31 WARN  App: Connection pool is empty. Waiting for connection...
+2025-05-23 10:01:35 INFO  App: Connection acquired.
+2025-05-23 10:01:40 INFO  Auth: Failed login attempt for user 'root' from 192.168.1.99
+2025-05-23 10:01:41 WARN  Auth: Suspicious activity detected from IP 192.168.1.99
+2025-05-23 10:01:45 ERROR Auth: Account 'root' locked due to multiple failed attempts.
+2025-05-23 10:02:00 INFO  System: Hourly backup started.
+2025-05-23 10:02:05 INFO  Backup: Compressing /var/data/users...
+2025-05-23 10:02:10 ERROR Backup: Disk space low! Available: 500MB.
+2025-05-23 10:02:15 WARN  System: Cleaning up old logs to free space.
+2025-05-23 10:02:20 INFO  System: Freespace increased to 2GB.
+2025-05-23 10:02:30 DEBUG API: Received GET request for /api/v1/config
+2025-05-23 10:02:35 INFO  App: Reloading configuration...
+2025-05-23 10:02:36 INFO  App: Configuration reload successful.
+2025-05-23 10:02:40 ERROR API: Timeout while reading from API endpoint /external/pricing
+2025-05-23 10:02:45 ERROR API: Timeout while reading from API endpoint /external/pricing
+2025-05-23 10:02:50 ERROR API: Timeout while reading from API endpoint /external/pricing
+2025-05-23 10:02:55 WARN  App: Fallback pricing model activated.
+2025-05-23 10:03:00 INFO  Metrics: CPU: 55%, Mem: 65%, Disk: 21%
+2025-05-23 10:03:10 INFO  Auth: User 'admin' changed password.
+2025-05-23 10:03:15 DEBUG Database: Transaction started: TX_9982
+2025-05-23 10:03:18 INFO  Database: Transaction TX_9982 committed.
+2025-05-23 10:03:20 INFO  Worker: Job 'ProcessOrder' [ID: 554] started.
+2025-05-23 10:03:25 INFO  Worker: Job 'ProcessOrder' [ID: 554] processing item 1/5.
+2025-05-23 10:03:30 INFO  Worker: Job 'ProcessOrder' [ID: 554] processing item 2/5.
+2025-05-23 10:03:35 INFO  Worker: Job 'ProcessOrder' [ID: 554] processing item 3/5.
+2025-05-23 10:03:40 ERROR Worker: Job 'ProcessOrder' [ID: 554] failed on item 4/5. Reason: InvalidSku
+2025-05-23 10:03:45 WARN  Worker: Job 'ProcessOrder' [ID: 554] partially completed with errors.
+2025-05-23 10:04:00 INFO  Network: Incoming traffic spike detected.
+2025-05-23 10:04:05 WARN  LoadBalancer: Backend server 1 response time > 2000ms
+2025-05-23 10:04:10 ERROR LoadBalancer: Backend server 2 is unreachable.
+2025-05-23 10:04:15 INFO  LoadBalancer: Removing Backend server 2 from pool.
+2025-05-23 10:04:20 INFO  LoadBalancer: Traffic rerouted to Backend server 1 & 3.
+2025-05-23 10:04:25 DEBUG App: Autoscaler triggered: Scale up +1 replica.
+2025-05-23 10:04:30 INFO  System: Provisioning new instance i-0abcdef123.
+2025-05-23 10:04:45 INFO  System: Instance i-0abcdef123 ready.
+2025-05-23 10:04:50 INFO  LoadBalancer: Adding Backend server 4 (new) to pool.
+2025-05-23 10:05:00 INFO  Metrics: CPU: 80%, Mem: 70%, Disk: 21%
+2025-05-23 10:05:05 ERROR App: OutOfMemoryError in thread 'ReportGenerator'
+2025-05-23 10:05:06 ERROR App: JVM Heap space exhausted.
+2025-05-23 10:05:10 WARN  App: Restarting application container due to crash.
+2025-05-23 10:05:15 INFO  System: Container stopping...
+2025-05-23 10:05:20 INFO  System: Container stopped.
+2025-05-23 10:05:25 INFO  System: Container starting...
+2025-05-23 10:05:30 INFO  App: Service v2.4.1 initialized.
+2025-05-23 10:05:35 INFO  Database: Connection established.
+2025-05-23 10:05:40 INFO  App: Service back online.
+2025-05-23 10:05:45 DEBUG API: Received GET request for /api/v1/status
+2025-05-23 10:05:50 INFO  Auth: User 'audit_bot' authenticating via API Key.
+2025-05-23 10:05:55 WARN  Auth: API Key is expiring in 2 days.
+2025-05-23 10:06:00 INFO  Metrics: CPU: 20%, Mem: 30%, Disk: 21%
+2025-05-23 10:06:05 INFO  Cron: Scheduled task 'DailyDigest' started.
+2025-05-23 10:06:10 ERROR Cron: Task 'DailyDigest' failed. Mail server unreachable.
+2025-05-23 10:06:15 INFO  Cron: Retrying 'DailyDigest' in 60 seconds.
+2025-05-23 10:06:20 DEBUG App: User preferences updated for user_id=449.
+2025-05-23 10:06:25 INFO  Filesystem: Mounting volume /dev/xvdf...
+2025-05-23 10:06:30 INFO  Filesystem: Volume mounted at /data/backup.
+2025-05-23 10:06:35 INFO  Backup: Copying files to /data/backup...
+2025-05-23 10:06:40 WARN  Backup: File 'large_dump.sql' took 5s to copy.
+2025-05-23 10:06:45 INFO  Backup: Verify integrity... OK.
+2025-05-23 10:06:50 INFO  Filesystem: Unmounting volume /dev/xvdf.
+2025-05-23 10:07:00 INFO  Metrics: CPU: 25%, Mem: 32%, Disk: 21%
+2025-05-23 10:07:05 ERROR API: 500 Internal Server Error on /api/v1/payment
+2025-05-23 10:07:10 ERROR PaymentGateway: Transaction declined. Code: 99
+2025-05-23 10:07:15 WARN  App: Rolling back payment transaction TX_8871.
+2025-05-23 10:07:20 INFO  App: Rollback successful.
+2025-05-23 10:07:25 DEBUG API: Received GET request for /api/v1/invoices
+2025-05-23 10:07:30 INFO  API: Generated invoice PDF. Size: 200KB.
+2025-05-23 10:07:35 INFO  Email: Sent invoice to customer@example.com
+2025-05-23 10:07:40 INFO  System: Updates available: 3 security patches.
+2025-05-23 10:07:45 WARN  System: Reboot required to apply kernel patches.
+2025-05-23 10:07:50 INFO  Auth: User 'admin' scheduled maintenance for 22:00.
+2025-05-23 10:08:00 INFO  Metrics: CPU: 22%, Mem: 32%, Disk: 21%
+2025-05-23 10:08:05 INFO  Worker: Job 'ImageResize' [ID: 601] started.
+2025-05-23 10:08:10 DEBUG Worker: Resizing image1.jpg to 1024x768.
+2025-05-23 10:08:12 DEBUG Worker: Resizing image2.jpg to 1024x768.
+2025-05-23 10:08:14 DEBUG Worker: Resizing image3.jpg to 1024x768.
+2025-05-23 10:08:16 ERROR Worker: Corrupt image header in image4.jpg.
+2025-05-23 10:08:18 WARN  Worker: Skipping image4.jpg.
+2025-05-23 10:08:20 INFO  Worker: Job 'ImageResize' completed.
+2025-05-23 10:08:25 INFO  App: WebSocket server started on port 9000.
+2025-05-23 10:08:30 INFO  App: Client connected: SessionID=ws_01
+2025-05-23 10:08:35 INFO  App: Client connected: SessionID=ws_02
+2025-05-23 10:08:40 WARN  App: WebSocket high latency detected (300ms).
+2025-05-23 10:08:45 INFO  App: Client disconnected: SessionID=ws_01
+2025-05-23 10:08:50 ERROR App: WebSocket handler exception: ConnectionReset
+2025-05-23 10:08:55 INFO  System: Log rotation initiated.
+2025-05-23 10:09:00 INFO  Metrics: CPU: 30%, Mem: 35%, Disk: 21%
+2025-05-23 10:09:05 DEBUG API: Received POST request for /api/v1/feedback
+2025-05-23 10:09:10 INFO  App: Feedback received: "Great service!"
+2025-05-23 10:09:15 INFO  Database: Connection pool usage: 5/20
+2025-05-23 10:09:20 INFO  Database: Connection pool usage: 15/20
+2025-05-23 10:09:25 WARN  Database: Connection pool usage: 19/20 (High)
+2025-05-23 10:09:28 ERROR Database: Connection pool exhausted.
+2025-05-23 10:09:30 ERROR Database: Connection failed to database
+2025-05-23 10:09:35 INFO  Database: Expanding pool size to 30.
+2025-05-23 10:09:40 INFO  Database: Pool expansion successful. Usage: 20/30.
+2025-05-23 10:09:45 INFO  Auth: User 'guest' session expired.
+2025-05-23 10:09:50 DEBUG App: Garbage collection run. Freed 200MB.
+2025-05-23 10:09:55 INFO  App: Memory usage stable.
+2025-05-23 10:10:00 INFO  Metrics: CPU: 40%, Mem: 40%, Disk: 21%
+2025-05-23 10:10:05 INFO  Security: Firewall rule updated. Blocked subnet 10.5.0.0/16
+2025-05-23 10:10:10 WARN  Security: Port scan detected from 203.0.113.55
+2025-05-23 10:10:15 INFO  Security: IP 203.0.113.55 added to deny list.
+2025-05-23 10:10:20 ERROR API: Timeout while reading from API endpoint /external/geo
+2025-05-23 10:10:25 INFO  App: Geo-lookup failed, using default region 'US'.
+2025-05-23 10:10:30 DEBUG API: Response time: 450ms
+2025-05-23 10:10:35 INFO  Cache: Redis connection ping... PONG.
+2025-05-23 10:10:40 INFO  Cache: Memcached connection ping... PONG.
+2025-05-23 10:10:45 ERROR Cache: Redis write failed. Read-only mode.
+2025-05-23 10:10:50 WARN  Cache: Falling back to local memory cache.
+2025-05-23 10:10:55 INFO  System: Fan speed increased to 4000 RPM.
+2025-05-23 10:11:00 INFO  Metrics: CPU: 60%, Mem: 45%, Disk: 21%
+2025-05-23 10:11:05 DEBUG App: Rendered template 'index.html' in 12ms.
+2025-05-23 10:11:10 DEBUG App: Rendered template 'dashboard.html' in 35ms.
+2025-05-23 10:11:15 ERROR App: Template error: missing variable {{ username }}
+2025-05-23 10:11:20 INFO  Auth: User 'manager' logged in.
+2025-05-23 10:11:25 INFO  App: Exporting report to CSV...
+2025-05-23 10:11:30 INFO  App: Export complete. Rows: 1500.
+2025-05-23 10:11:35 INFO  Email: Sending report to manager@example.com
+2025-05-23 10:11:40 ERROR Email: SMTP connection refused.
+2025-05-23 10:11:45 WARN  Email: Queuing email for retry.
+2025-05-23 10:11:50 INFO  Cron: Scheduled task 'EmailRetry' started.
+2025-05-23 10:11:55 INFO  Email: Retry successful. Message sent.
+2025-05-23 10:12:00 INFO  Metrics: CPU: 28%, Mem: 42%, Disk: 21%
+2025-05-23 10:12:05 INFO  App: New feature flag 'DarkTheme' enabled.
+2025-05-23 10:12:10 DEBUG App: User 449 toggled DarkTheme ON.
+2025-05-23 10:12:15 INFO  Database: Running migration script v2_4_2.sql
+2025-05-23 10:12:20 INFO  Database: Migration complete. No errors.
+2025-05-23 10:12:25 WARN  App: Deprecated API usage: /api/v0/users
+2025-05-23 10:12:30 INFO  App: Redirecting to /api/v1/users
+2025-05-23 10:12:35 ERROR App: NullPointerException in UserHandler.java:45
+2025-05-23 10:12:40 ERROR App: Stacktrace: at com.example.App.main(App.java:10)
+2025-05-23 10:12:45 INFO  System: Crash report generated at /var/crash/report_99.dmp
+2025-05-23 10:12:50 INFO  Monitoring: Heartbeat signal sent.
+2025-05-23 10:12:55 INFO  Monitoring: Ack received.
+2025-05-23 10:13:00 INFO  Metrics: CPU: 33%, Mem: 44%, Disk: 21%
+2025-05-23 10:13:05 WARN  Disk: IO wait high (15%).
+2025-05-23 10:13:10 INFO  Disk: Flushing buffers...
+2025-05-23 10:13:15 INFO  Disk: IO wait returned to normal.
+2025-05-23 10:13:20 DEBUG API: Received PUT request for /api/v1/settings
+2025-05-23 10:13:25 INFO  App: Settings saved.
+2025-05-23 10:13:30 INFO  Auth: 2FA challenge initiated for user 'admin'.
+2025-05-23 10:13:35 INFO  Auth: 2FA verification successful.
+2025-05-23 10:13:40 ERROR API: 403 Forbidden on /admin/delete_user
+2025-05-23 10:13:45 WARN  Auth: Unauthorized access attempt to /admin
+2025-05-23 10:13:50 INFO  Security: Incident logged ID #9001.
+2025-05-23 10:13:55 INFO  App: Shutting down for maintenance...
+2025-05-23 10:14:00 INFO  App: Saving state...
+2025-05-23 10:14:05 INFO  Database: Closing connections...
+2025-05-23 10:14:10 INFO  Network: Stopping interface eth0...
+2025-05-23 10:14:15 INFO  System: Shutdown complete.
+2025-05-23 10:14:20 INFO  System: Restarting...
+2025-05-23 10:14:25 INFO  System: Boot sequence initiated.
+2025-05-23 10:14:30 INFO  App: Starting Service v2.4.2...
+2025-05-23 10:14:35 ERROR Database: Connection failed to database
+2025-05-23 10:14:40 INFO  Database: Retrying...
+2025-05-23 10:14:45 INFO  Database: Connection successful.
+2025-05-23 10:14:50 INFO  App: Service ready.
+2025-05-23 10:14:55 DEBUG API: Received GET request for /
+2025-05-23 10:15:00 INFO  Metrics: CPU: 10%, Mem: 15%, Disk: 21%
+2025-05-23 10:15:05 INFO  Cron: Job 'HourlySummary' running.
+2025-05-23 10:15:10 WARN  Cron: Job 'HourlySummary' taking longer than expected.
+2025-05-23 10:15:15 INFO  Cron: Job 'HourlySummary' finished. Time: 10.5s
+2025-05-23 10:15:20 ERROR API: Timeout while reading from API endpoint /external/weather
+2025-05-23 10:15:25 INFO  App: Weather widget disabled.
+2025-05-23 10:15:30 INFO  Auth: User 'support' logged in.
+2025-05-23 10:15:35 DEBUG App: Querying support tickets...
+2025-05-23 10:15:40 INFO  App: Found 5 open tickets.
+2025-05-23 10:15:45 INFO  Ticket: #101 closed by 'support'.
+2025-05-23 10:15:50 INFO  Ticket: #102 updated.
+2025-05-23 10:15:55 ERROR Ticket: Failed to save comment on #103.
+2025-05-23 10:16:00 INFO  Metrics: CPU: 12%, Mem: 18%, Disk: 21%
+2025-05-23 10:16:05 INFO  App: Background sync started.
+2025-05-23 10:16:10 DEBUG App: Syncing record 1...
+2025-05-23 10:16:15 DEBUG App: Syncing record 2...
+2025-05-23 10:16:20 DEBUG App: Syncing record 3...
+2025-05-23 10:16:25 ERROR App: Sync failed on record 4. Network unreachable.
+2025-05-23 10:16:30 INFO  App: Background sync paused.
+2025-05-23 10:16:35 WARN  Network: Wi-Fi signal strength low.
+2025-05-23 10:16:40 INFO  Network: Switched to Ethernet.
+2025-05-23 10:16:45 INFO  App: Background sync resumed.
+2025-05-23 10:16:50 INFO  App: Sync complete.
+2025-05-23 10:16:55 INFO  System: Idle mode activated.
+2025-05-23 10:17:00 INFO  Metrics: CPU: 5%, Mem: 15%, Disk: 21%
+2025-05-23 10:17:05 INFO  Backup: Differential backup started.
+2025-05-23 10:17:10 INFO  Backup: Uploading to S3 bucket 'my-app-backups'...
+2025-05-23 10:17:15 INFO  Backup: Upload 20%...
+2025-05-23 10:17:20 INFO  Backup: Upload 50%...
+2025-05-23 10:17:25 INFO  Backup: Upload 80%...
+2025-05-23 10:17:30 INFO  Backup: Upload 100%. Success.
+2025-05-23 10:17:35 DEBUG API: Received HEAD request for /
+2025-05-23 10:17:40 INFO  App: Health check from LoadBalancer. Status: 200 OK.
+2025-05-23 10:17:45 ERROR Database: Deadlock detected in transaction TX_771.
+2025-05-23 10:17:50 INFO  Database: Transaction TX_771 rolled back.
+2025-05-23 10:17:55 WARN  App: Retrying transaction TX_771...
+2025-05-23 10:18:00 INFO  Database: Transaction TX_771 committed on retry.
+2025-05-23 10:18:05 INFO  Metrics: CPU: 15%, Mem: 20%, Disk: 21%
+2025-05-23 10:18:10 INFO  Auth: User 'test_user' created.
+2025-05-23 10:18:15 INFO  Auth: User 'test_user' deleted.
+2025-05-23 10:18:20 ERROR App: File not found: /tmp/temp_report.pdf
+2025-05-23 10:18:25 WARN  App: Ignoring missing temp file.
+2025-05-23 10:18:30 INFO  System: Processor temperature 45C.
+2025-05-23 10:18:35 INFO  System: All systems nominal.
+2025-05-23 10:18:40 INFO  Log: End of log file segment.
