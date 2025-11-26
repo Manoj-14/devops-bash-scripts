@@ -1,0 +1,5 @@
+/demo-dir
+/logs
+*log
+*.txt
+*.png
